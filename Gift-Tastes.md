@@ -4,19 +4,19 @@ Note that an NPC may have opinions of *categories* of items, as well as specific
 
 ---
 ## Serge
-|         | Items/Categories | Reaction Dialogue | Reaction on Birthday |
-|---------|------------------|-------------------|----------------------|
-| Love    | Coffee, Chocolate Cake, Strawberry | | |
-| Like    | | | | 
-| Neutral | | | |
-| Dislike | | | |
-| Hate    | | | |
+|         | Items/Categories | Reaction Dialogue |
+|---------|------------------|-------------------|
+| Love    | Coffee, Chocolate Cake, Strawberry | |
+| Like    | | |
+| Neutral | | |
+| Dislike | | |
+| Hate    | | |
 
 ## Jo
-|         | Items/Categories | Reaction Dialogue | Reaction on Birthday |
-|---------|------------------|-------------------|----------------------|
-| Love    | Coffee, Cookie, Blueberry | | |
-| Like    | | | |
-| Neutral | | | |
-| Dislike | | | |
-| Hate    | | | |
+|         | Items/Categories | Reaction Dialogue |
+|---------|------------------|-------------------|
+| Love    | Coffee, Cookie, Blueberry | |
+| Like    | | |
+| Neutral | | |
+| Dislike | | |
+| Hate    | | |
