@@ -20,11 +20,11 @@ There are 12 pieces of information that make up an NPC's vital data. They are:
 | Field | Serge | Jo |
 |-------|-------|----|
 | **Name** | Serge | Jo |
-| **Age** | | |
+| **Age** | `adult` | `adult` |
 | **Manners** | | |
 | **Shyness** | | |
 | **Optimism** | | |
-| **Gender** | male | female |
+| **Gender** | `male` | `female`|
 | **Dating Option** | `non-datable` | `non-datable` |
 | **Love Interest** | | |
 | **Home Region** | | |
