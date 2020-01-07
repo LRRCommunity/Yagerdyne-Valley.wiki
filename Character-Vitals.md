@@ -25,7 +25,7 @@ There are 12 pieces of information that make up an NPC's vital data. They are:
 | **Shyness** | | |
 | **Optimism** | | |
 | **Gender** | male | female |
-| **Dating Option** | | |
+| **Dating Option** | `non-datable` | `non-datable` |
 | **Love Interest** | | |
 | **Home Region** | | |
 | **Birthday** | mid-spring | late summer |
