@@ -2,7 +2,7 @@ An NPC can have between 6 and 12 portraits.  The first 6 are neutral, happy, sad
 
 | | Serge | Jo |
 |-|-------|----|
-| Neutral | ![](https://imgur.com/zB9A0xE) | ![](https://imgur.com/tkjNHTV) |
+| Neutral | ![Serge Neutral](https://imgur.com/zB9A0xE) | ![](https://imgur.com/tkjNHTV) |
 | Happy | ![](https://imgur.com/zc2Rl7W) | ![](https://imgur.com/4MTBj6e) |
 | Sad | ![](https://imgur.com/QkL6W2E) | ![](https://imgur.com/RcfWZNb) |
 | Unique | ![](https://imgur.com/sNZ5Hfu) | ![](https://imgur.com/tgZFRfa) |
