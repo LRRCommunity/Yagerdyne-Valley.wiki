@@ -2,9 +2,9 @@ An NPC can have between 6 and 12 portraits.  The first 6 are neutral, happy, sad
 
 | | Serge | Jo |
 |-|-------|----|
-| Neutral | ![Serge Neutral](https://imgur.com/zB9A0xE) | ![](https://imgur.com/tkjNHTV) |
-| Happy | ![](https://imgur.com/zc2Rl7W) | ![](https://imgur.com/4MTBj6e) |
-| Sad | ![](https://imgur.com/QkL6W2E) | ![](https://imgur.com/RcfWZNb) |
-| Unique | ![](https://imgur.com/sNZ5Hfu) | ![](https://imgur.com/tgZFRfa) |
-| Love | ![](https://imgur.com/fpFs7cP) | ![](https://imgur.com/F0k05RT) |
-| Angry | ![](https://imgur.com/JyIxp6s) | ![](https://imgur.com/hAU5RLt) |
+| Neutral | ![](https://imgur.com/zB9A0xE.png) | ![](https://imgur.com/tkjNHTV.png) |
+| Happy | ![](https://imgur.com/zc2Rl7W.png) | ![](https://imgur.com/4MTBj6e.png) |
+| Sad | ![](https://imgur.com/QkL6W2E.png) | ![](https://imgur.com/RcfWZNb.png) |
+| Unique | ![](https://imgur.com/sNZ5Hfu.png) | ![](https://imgur.com/tgZFRfa.png) |
+| Love | ![](https://imgur.com/fpFs7cP.png) | ![](https://imgur.com/F0k05RT.png) |
+| Angry | ![](https://imgur.com/JyIxp6s.png) | ![](https://i.imgur.com/hAU5RLt.png) |
