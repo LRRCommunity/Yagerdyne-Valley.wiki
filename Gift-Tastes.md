@@ -10,7 +10,7 @@ Note that an NPC may have opinions of *categories* of items, as well as specific
 | Like    | | |
 | Neutral | | |
 | Dislike | | |
-| Hate    | | |
+| Hate    | Eggplant | |
 
 ## Jo
 |         | Items/Categories | Reaction Dialogue |
