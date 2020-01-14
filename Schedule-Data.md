@@ -1,0 +1,3 @@
+An NPC's schedule associates date identifiers (such as `spring_16` or `Fri`) with a list of schedule entries for that day. Most entries specify three things: the time of day to start moving, the location (both map name and tile) to move to, and which direction to face upon arrival. Optionally, an animation or line of dialogue to play at the end of the route can be provided as well.
+
+Other schedule commands exist, but are not well-documented if at all. These include `GOTO` and `MAIL`. More research is required to figure out what these commands are for; findings will be added to this page.
