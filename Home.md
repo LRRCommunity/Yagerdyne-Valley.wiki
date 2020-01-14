@@ -6,3 +6,4 @@ This is where various bits of information about the mod will be kept.
 * [[Gift Tastes]]
 * [[Schedule Data]]
 * [[Character Portraits]]
+* [[Character Dialogue]]
