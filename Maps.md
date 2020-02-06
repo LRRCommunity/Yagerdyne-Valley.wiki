@@ -1,1 +1,1 @@
-There are currently two new maps added by the mod. One is the interior of Serge and Jo's house, and the other is a variant of it made for a "card Game Related" cutscene.
+There are currently two new maps added by the mod. One is the interior of Serge and Jo's house, and the other is a variant of it made for a "Card Game Related" cutscene.
