@@ -26,8 +26,8 @@ There are 12 pieces of information that make up an NPC's vital data. They are:
 | **Optimism** | | |
 | **Gender** | `male` | `female`|
 | **Dating Option** | `non-datable` | `non-datable` |
-| **Love Interest** | | |
-| **Home Region** | | |
+| **Love Interest** | `Jo` | `Serge` |
+| **Home Region** | `Town` | `Town` |
 | **Birthday** | mid-spring | late summer |
-| **Relationships** | | |
+| **Relationships** | Jo 'Partner' | Serge 'Partner' |
 | **Default Location** | | |
